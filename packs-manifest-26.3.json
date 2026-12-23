@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.23.7",
+  "version": "2026.12.23.11",
   "defaultProfile": "lite",
   "packs": {
     "full": {
       "file": "Kingdom-Full.zip",
-      "url": "https://github.com/DouglasPerrone/kingdom-modpack/releases/download/packs-v2026.12.23.7/Kingdom-Full.zip",
-      "size": 75792729,
-      "sha1": "38bd160db65030deedab2452a5a290e6931c5c5e",
-      "sha256": "9d822ff768ea4d20ab03711bca7111727fb273c510907df591c709578f0b81ad"
+      "url": "https://github.com/DouglasPerrone/kingdom-modpack/releases/download/packs-v2026.12.23.11/Kingdom-Full.zip",
+      "size": 84503288,
+      "sha1": "8a8dd45dce3d2da8982aca1c377d7d4aadd8742e",
+      "sha256": "4172c4d6e928a950ddb37e8b6fc22084cfe018019529dd64c2ca39215fe98cdd"
     },
     "lite": {
       "file": "Kingdom-Lite.zip",
-      "url": "https://github.com/DouglasPerrone/kingdom-modpack/releases/download/packs-v2026.12.23.7/Kingdom-Lite.zip",
-      "size": 64188552,
-      "sha1": "a7d1383283a722aa107b366ac365b55a9078c107",
-      "sha256": "8f5742e3ee5c4e31baacf453d3159f690d2deb083a060155f3831a96373482b9"
+      "url": "https://github.com/DouglasPerrone/kingdom-modpack/releases/download/packs-v2026.12.23.11/Kingdom-Lite.zip",
+      "size": 72899111,
+      "sha1": "afc81ec59229ef108b66d252199e5bd53b3f3232",
+      "sha256": "b054615bddf0410ee105f98cd40a6229f8cdd6363fc37de2ffc2899e88e2004a"
     }
   }
 }
